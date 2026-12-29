@@ -1,0 +1,16 @@
+Package: secureobs
+Version: 0.3.1
+Architecture: amd64
+Maintainer: SecureObs <security@secureobs.com>
+Installed-Size: 9327
+Section: utils
+Priority: optional
+Homepage: https://www.secureobs.com
+Description: SecureObs command-line interface
+ Publishes local scanner results (for example LASA host scans) to SecureObs over authenticated HTTPS. Scanners run independently; nothing is uploaded unless an upload command is run.
+Filename: pool/main/s/secureobs/secureobs_0.3.1_amd64.deb
+Size: 3964666
+MD5sum: 9fe527e24f45ec2366153b116690fa2a
+SHA1: dedf4b0a8f20ef522014760db63b5c86f4a591dc
+SHA256: 180c53186288b0318a4eb28143389470a3401974b0cb927e66f6e8f29b97ccda
+

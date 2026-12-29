@@ -1,0 +1,23 @@
+Origin: SecureObs
+Label: SecureObs CLI
+Suite: stable
+Codename: stable
+Date: Tue, 14 Nov 2023 22:13:20 GMT
+Architectures: amd64 arm64
+Components: main
+Description: SecureObs CLI packages
+MD5Sum:
+ 6b06074ae4d90af6e78f65d14c3e103c              655 main/binary-amd64/Packages
+ ec614bfde5077c53c33a5f4a938c084f              456 main/binary-amd64/Packages.gz
+ bb44a965f1247d71c4d331c781b70e47              655 main/binary-arm64/Packages
+ 5a4f1cf6fc96bec0128871f5575c0e85              453 main/binary-arm64/Packages.gz
+SHA1:
+ ce98b0b0de0d50dc9ea276b7f2442f8a98ca2d5d              655 main/binary-amd64/Packages
+ b0999e5e193a312dc91938ed3616c6d07243dd3f              456 main/binary-amd64/Packages.gz
+ cbfea6dcbe3339a5ec2436b4b3084014d3bf1c9a              655 main/binary-arm64/Packages
+ edd93062a64f1cada1d50611811ff9ef426e273c              453 main/binary-arm64/Packages.gz
+SHA256:
+ fa1464937e24da89e39fef483e8a1f126391d0801a9a3e1ed95f8a9c76d3cf4a              655 main/binary-amd64/Packages
+ 206ba8f32deac2254a1a9e1a43a9dc9828899952b05fc39cb24edf52e9acd918              456 main/binary-amd64/Packages.gz
+ d43bfe21e1134f95861685974af66e9d83c002db0cf2f2470d63bf3d612e68e6              655 main/binary-arm64/Packages
+ 2a45eb3e96322f5842df68e3bf53972ae42bb3ffe541b5c209259e4b11de635f              453 main/binary-arm64/Packages.gz
