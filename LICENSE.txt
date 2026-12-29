@@ -1,0 +1,11 @@
+SecureObs CLI — Binary Distribution Terms
+
+Copyright (c) SecureObs. All rights reserved.
+
+Binary redistribution and use of the SecureObs CLI are governed by the
+SecureObs Terms of Service at https://www.secureobs.com/terms.
+
+Third-party open-source Go modules compiled into the binary are listed in
+THIRD_PARTY_NOTICES.txt under their respective upstream licenses.
+
+Contact: legal@secureobs.com
